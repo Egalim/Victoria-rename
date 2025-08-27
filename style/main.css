@@ -1,0 +1,156 @@
+@charset "UTF-8";
+
+*:where(:not(html, iframe, canvas, img, svg, video, audio,select,input):not(svg *, symbol *)) {
+  all: unset;
+  display: revert;
+}
+
+/* Remove list styles (bullets/numbers) */
+ol,
+ul,
+menu {
+  list-style: none;
+}
+
+/* For images to not be able to exceed their container */
+img {
+  max-inline-size: 100%;
+  max-block-size: 100%;
+}
+
+/* removes spacing between cells in tables */
+table {
+  border-collapse: collapse;
+}
+
+*,
+*::before,
+*::after{
+    padding: 0;
+    margin: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+a{
+   text-decoration: none;
+    color: #000;
+}
+a:hover{
+    color: rgba(38, 9, 0, 0.92);  
+    cursor: pointer;
+}
+
+ul,ol,li{
+    list-style: none;
+	padding: 0;
+	margin: 0;
+}
+input, select {
+    outline:none;
+}
+
+htmml, body{
+    background-color: #FFF9F8;
+    color: #150601;
+    font-size: 16px;
+    font-family: Open Sans;
+    padding: 0;
+	margin: 0;
+}
+
+html{
+	scroll-behavior: smooth; 
+    overflow-x: hidden;
+}
+
+
+.container{
+    width: 1200px;
+    margin: 0px auto;
+    padding-bottom: 20px;
+}
+
+h1{
+    font-weight: 600;
+    font-size: 28px;
+}
+h2{
+    font-weight: 600;
+    font-size: 20px;
+}
+
+h3{
+    font-weight: 400;
+    font-size: 18px;
+}
+h4{
+    font-weight: 600;
+    font-size: 16px;
+}
+
+h5{
+    font-weight: 400;
+    font-size: 16px;
+}
+h6{
+    font-weight: 400;
+    font-size: 14px;
+}
+strong{
+    font-weight: 600;
+}
+/*-------------------------------------------*/
+.header{
+    display: flex;
+    margin-top: 20px;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: center;
+    vertical-align: middle;
+    margin-bottom: 10px;
+}
+.nav {
+    display: flex;
+}
+.nav :not(:last-child){
+    margin-right: 85px;
+}
+.contact-header{
+    text-align: center;
+}
+
+.contact-header p{
+    font-weight: 400;
+    font-size: 14px;
+    color: #4A4A4A;
+    margin-bottom: 2px;
+}
+
+.contact-header a{
+    font-weight: 700;
+    font-size: 16px;
+}
+
+/*-------------------------------------------*/
+
+.h1_main{
+    width: 100%; 
+   text-align: center; 
+   border-bottom: 1px solid #AE0000; 
+   line-height: 0.1em;
+   margin: 10px 0 20px; 
+}
+h1 span { 
+    background:#FFF9F8; 
+    padding:0 10px; 
+}
+
+.block_main{
+    margin-bottom: 80px;
+}
+
+/*-------------------------------------------*/
+footer{
+    margin-top: 30px;
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width">
+        <link rel="stylesheet" href="style/main.css">
+        <link rel="stylesheet" href="style/style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+        <title>Victoria</title>
+    </head>
+    <body>
+    <div class="container"> 
+        
+         <div class="header">
+            <div class="logo">
+            <img src="icon/logo.svg" alt="logo">
+            </div>
+            <ul class="nav">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="rooms.html">Номера</a></li>
+                <li><a href="service.html">Услуги</a></li>
+                <li><a href="feedback.html">Отзывы</a></li>
+                <li><a href="contact.html">Контакты</a></li>
+            </ul>
+            <div class="contact-header">
+                <p>телефон ресепшн</p>
+                <a href="tel:+7 (3532) 75-76-12">+7 (3532) 75-76-12</a>
+            </div>
+        </div>
+        
+        <form method="post" action="book.php" class="book_form">
+        
+        <div class="main_block_book">
+        
+         <div class="col1_book block_book">
+            
+             <div class="mini_block_book"><label for="checkin"><h5>Дата заезда:</h5></label>
+                 <input type="date" name="checkin" id="checkin"></div>
+        
+          <div class="mini_block_book"><label for="checkout"><h5>Дата выезда:</h5></label>
+              <input type="date" name="checkout" id="checkout"></div>
+        </div>
+         
+         <div class="col2_book block_book">
+             <div class="mini_block_book"><label for="guests"><h5>Количество гостей:</h5></label>
+                 <input type="number" name="guests" id="guests" placeholder="1"></div>
+
+              <div class="mini_block_book"><label for="room_type"><h5>Тип номера:</h5></label>
+            <select id="room_type" name="room_type" required>
+                <option value="Одноместный (17кв.м)">Одноместный (17кв.м)</option>
+                <option value="Одноместный (25кв.м)">Одноместный (25кв.м)</option>
+                <option value="Двухместный">Двухместный</option>
+                <option value="Люкс семейный">Люкс семейный</option> 
+                <option value="Апартаменты в пентахусе">Апартаменты в пентахусе</option>
+                  </select></div>
+        </div>
+
+         <div class="col3_book">
+             <div class="mini_block_book"><label for="name"><h5>Ваше имя:</h5></label>
+                 <input type="text" name="name" id="name" placeholder="ФИО"></div>
+          
+              <div class="mini_block_book"><label for="phone"><h5>Телефон:</h5></label>
+                  <input type="tel" id="phone" name="phone" placeholder="+79871111111"></div>
+
+              <div class="mini_block_book"><label for="email"><h5>Адрес электронной почты:</h5></label>
+                  <input type="email" name="email" id="email" placeholder="victoria@gmail.com"></div>
+        </div>
+         
+         
+          <button type="submit" name="submit" class="booking_btn" style="width: 210px; margin-top: 20px;"><h4>Забронировать номер</h4></button>
+          </div>
+          
+        </form>
+        
+        <footer>
+        <h4>© 2013 Гостиница «Виктория» в Оренбурге, все права защищены.</h4>
+        </footer>
+        
+        </div>
+    </body>
+</html>
